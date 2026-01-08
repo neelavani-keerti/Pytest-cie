@@ -7,4 +7,4 @@ def test_book_details():
         "Book author:Arun\n"
         "Year of public:2003\n"
     )
-    assert product_details("B103", "Kalam", "Arun", 2003) == expected_output
+    assert book_details("B103", "Kalam", "Arun", 2003) == expected_output
